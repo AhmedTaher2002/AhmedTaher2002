@@ -23,7 +23,7 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 Junior Engineer | Backend Developer  
+- 🎓 Full-Stack Engineer (.NET · Angular · React · Flutter)  
 - 🧱 Strong experience with **ASP.NET Core & EF Core (Code First)**  
 - 🔐 Skilled in **JWT Authentication & Role-Based Authorization**  
 - 🧠 Knowledgeable in **Clean Architecture & System Design**  
@@ -43,10 +43,13 @@
 ## 🛠️ Skills
 
 ### Programming Languages
-C# · SQL · JavaScript · HTML · CSS  
+C# · TypeScript · JavaScript · Dart · SQL · HTML · CSS  
 
 ### Backend Development
 ASP.NET Core · Web API · EF Core · Code First · RESTful APIs · JWT Authentication · Clean Architecture · LINQ · Role-Based Authorization  
+
+### Frontend Development
+Angular · React · TypeScript · Vite · Flutter · Dart · Responsive UI · REST API integration  
 
 ### Database & ORM
 SQL Server · EF Core Migrations · Relational Database Design · MySQL · PostgreSQL  
@@ -94,7 +97,7 @@ A comprehensive system for managing online quizzes, questions, student responses
 ---
 
 ### 🧮 Other Projects
-- **Portfolio Website** – Personal website showcasing projects and resume  
+- **Portfolio Website** – [Live portfolio](https://ahmed-taher-full-stack.pages.dev/) showcasing projects and resume, Arabic and English  
 - **Mini Banking System** – Simple console banking operations with C#  
 - **Library Management System** – ASP.NET Core CRUD application with EF Core  
 
