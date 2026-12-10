@@ -76,7 +76,7 @@ A full-featured backend system for managing hotel rooms, facilities, reservation
 - Many-to-Many relationships (Rooms–Facilities, Rooms–Offers)
 - Clean and scalable architecture
 
-🔗 [Repository Link](https://github.com/AhmedTaher2002/hotel-reservation-system)
+🔗 [Repository Link](https://github.com/AhmedTaher2002/Hotel_Reservation_System)
 
 ---
 
@@ -92,7 +92,7 @@ A comprehensive system for managing online quizzes, questions, student responses
 - RESTful APIs for integration with frontend applications
 - Secure user authentication and session management
 
-🔗 [Repository Link](https://github.com/AhmedTaher2002/Online_Examination_Platform)
+🔗 [Repository Link](https://github.com/AhmedTaher2002/Online_Quiz_System)
 
 ---
 
