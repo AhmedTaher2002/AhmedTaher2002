@@ -1,9 +1,23 @@
-# 👋 Hello, I'm Ahmed Taher
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=24&pause=1000&color=F70000&background=FFFFFF00&width=435&lines=Backend+Developer+%7C+ASP.NET+Core+)](https://git.io/typing-svg)
+# Ahmed Taher — Full-Stack Engineer
 
-🚀 **Backend Developer | ASP.NET Core | Entity Framework Core**
+**.NET · Angular · React · Flutter** — I build the systems businesses run on: ERP, point of sale, booking platforms and fleet management.
 
-Professional backend developer focused on building **clean, scalable, and secure web applications** using **ASP.NET Core** and **SQL Server**. Experienced in transforming business requirements into reliable APIs and well-structured systems.
+**Portfolio:** [ahmed-taher-full-stack.pages.dev](https://ahmed-taher-full-stack.pages.dev/) · [English](https://ahmed-taher-full-stack.pages.dev/?lang=en)
+
+[![Ahmed Taher portfolio](assets/portfolio.png)](https://ahmed-taher-full-stack.pages.dev/)
+
+---
+
+## Stack
+
+`.NET 8 / 10` · `ASP.NET Core` · `EF Core` · `C#` · `Angular` · `React` · `TypeScript` · `Vite` · `Flutter` · `SQL Server` · `PostgreSQL` · `SignalR` · `Docker` · `GitHub Actions`
+
+## Contact
+
+- Email: [ahmed.taher.salah.1@gmail.com](mailto:ahmed.taher.salah.1@gmail.com) · [ahmedtaheersalah@gmail.com](mailto:ahmedtaheersalah@gmail.com)
+- LinkedIn: [in/ahmed-taher-salah](https://www.linkedin.com/in/ahmed-taher-salah/)
+- GitHub: [@AhmedTaher2002](https://github.com/AhmedTaher2002)
+- WhatsApp: [+20 114 378 8004](https://wa.me/201143788004)
 
 ---
 
